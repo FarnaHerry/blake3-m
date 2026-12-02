@@ -12,7 +12,7 @@ int main() {
     std::string hex;
     for (std::uint8_t byte : digest) hex += std::format("{:02x}", byte);
     if (hex != "af1349b9f5f9a1a6a0404dea36dcc9499bcb25c9adc112b7cc9a93cae41f3262") {
-        std::println(stderr, "unexpected empty BLAKE3 digest: {}", hex);
+        std::println(std::cerr, "unexpected empty BLAKE3 digest: {}", hex);
         return 1;
     }
     std::println("blake3 {}: {}", blake3_version(), hex);
