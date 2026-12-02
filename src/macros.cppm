@@ -1,5 +1,5 @@
-// mcpplibs.mwrap.blake3.macros --- BLAKE3's header constants in
-// mcpplibs::mwrap::blake3::macros.
+// farnaherry.mwrap.blake3.macros --- BLAKE3's header constants in
+// farnaherry::mwrap::blake3::macros.
 module;
 #include <blake3.h>
 
@@ -19,13 +19,13 @@ inline constexpr auto value_BLAKE3_MAX_DEPTH = (BLAKE3_MAX_DEPTH);
 #undef BLAKE3_CHUNK_LEN
 #undef BLAKE3_MAX_DEPTH
 
-export module mcpplibs.mwrap.blake3.macros;
+export module farnaherry.mwrap.blake3.macros;
 
-export namespace mcpplibs::mwrap::blake3::macros {
+export namespace farnaherry::mwrap::blake3::macros {
 inline constexpr auto BLAKE3_VERSION_STRING = mwrap_blake3_capture::value_BLAKE3_VERSION_STRING;
 inline constexpr auto BLAKE3_KEY_LEN = mwrap_blake3_capture::value_BLAKE3_KEY_LEN;
 inline constexpr auto BLAKE3_OUT_LEN = mwrap_blake3_capture::value_BLAKE3_OUT_LEN;
 inline constexpr auto BLAKE3_BLOCK_LEN = mwrap_blake3_capture::value_BLAKE3_BLOCK_LEN;
 inline constexpr auto BLAKE3_CHUNK_LEN = mwrap_blake3_capture::value_BLAKE3_CHUNK_LEN;
 inline constexpr auto BLAKE3_MAX_DEPTH = mwrap_blake3_capture::value_BLAKE3_MAX_DEPTH;
-}  // namespace mcpplibs::mwrap::blake3::macros
+}  // namespace farnaherry::mwrap::blake3::macros

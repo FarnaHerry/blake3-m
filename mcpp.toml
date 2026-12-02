@@ -1,9 +1,9 @@
 # Module wrapper; upstream API preserved. Policy: mcpp-index/docs/mwrap.md.
 [package]
-namespace   = "mcpplibs.mwrap"
+namespace   = "farnaherry.mwrap"
 name        = "blake3"
 version     = "1.8.9"
-description = "BLAKE3 1.8.9 C++23 modules for mcpp (import mcpplibs.mwrap.blake3;): hash, keyed hash, KDF and XOF API over compat.blake3, with constants in mcpplibs::mwrap::blake3::macros"
+description = "BLAKE3 1.8.9 C++23 modules for mcpp (import farnaherry.mwrap.blake3;): hash, keyed hash, KDF and XOF API over compat.blake3, with constants in farnaherry::mwrap::blake3::macros"
 license     = "Apache-2.0"
 authors     = ["mcpp-community"]
 repo        = "https://github.com/FarnaHerry/blake3-m"

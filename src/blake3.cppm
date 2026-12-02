@@ -1,10 +1,10 @@
-// mcpplibs.mwrap.blake3 --- BLAKE3 1.8.9 as a C++23 module over compat.blake3.
+// farnaherry.mwrap.blake3 --- BLAKE3 1.8.9 as a C++23 module over compat.blake3.
 module;
 #include <blake3.h>
 
-export module mcpplibs.mwrap.blake3;
+export module farnaherry.mwrap.blake3;
 
-export import mcpplibs.mwrap.blake3.macros;
+export import farnaherry.mwrap.blake3.macros;
 
 export {
 using ::blake3_chunk_state;

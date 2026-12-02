@@ -12,25 +12,25 @@ The upstream C API is preserved unchanged over `compat.blake3` 1.8.9, compiled i
 
 ## Modules
 
-- `import mcpplibs.mwrap.blake3;`: `blake3_hasher`, standard hash, keyed hash, KDF, XOF seek, and re-exported macros
-- `import mcpplibs.mwrap.blake3.macros;`: `BLAKE3_VERSION_STRING`, `BLAKE3_KEY_LEN`, `BLAKE3_OUT_LEN`, `BLAKE3_BLOCK_LEN`, `BLAKE3_CHUNK_LEN`, `BLAKE3_MAX_DEPTH` in `mcpplibs::mwrap::blake3::macros`
+- `import farnaherry.mwrap.blake3;`: `blake3_hasher`, standard hash, keyed hash, KDF, XOF seek, and re-exported macros
+- `import farnaherry.mwrap.blake3.macros;`: `BLAKE3_VERSION_STRING`, `BLAKE3_KEY_LEN`, `BLAKE3_OUT_LEN`, `BLAKE3_BLOCK_LEN`, `BLAKE3_CHUNK_LEN`, `BLAKE3_MAX_DEPTH` in `farnaherry::mwrap::blake3::macros`
 
 > More Modules API -> [Usage and API](docs/usage.md)
 
 ## Getting started
 
 ```sh
-mcpp new blake3-demo --template mcpplibs.mwrap.blake3@1.8.9
+mcpp new blake3-demo --template farnaherry.mwrap.blake3@1.8.9
 cd blake3-demo
 mcpp run
 ```
 
 ```toml
 [dependencies]
-mcpplibs.mwrap.blake3 = "1.8.9"
+farnaherry.mwrap.blake3 = "1.8.9"
 ```
 
-When mixing `#include <mwrap/blake3/macros.hpp>` with `import mcpplibs.mwrap.blake3;`, place all `#include` directives before the first `import`.
+When mixing `#include <mwrap/blake3/macros.hpp>` with `import farnaherry.mwrap.blake3;`, place all `#include` directives before the first `import`.
 
 ## License
 

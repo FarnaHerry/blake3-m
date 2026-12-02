@@ -1,4 +1,4 @@
 [template]
-description  = "BLAKE3 digest with import mcpplibs.mwrap.blake3: standard hash, keyed hash, and derive_key"
+description  = "BLAKE3 digest with import farnaherry.mwrap.blake3: standard hash, keyed hash, and derive_key"
 default      = true
 post_message = "Run `mcpp run` to compute BLAKE3 digests."

@@ -12,25 +12,25 @@
 
 ## Modules
 
-- `import mcpplibs.mwrap.blake3;`：`blake3_hasher`、标准哈希、密钥哈希、KDF、XOF seek 及重导出的宏映射
-- `import mcpplibs.mwrap.blake3.macros;`：`BLAKE3_VERSION_STRING`、`BLAKE3_KEY_LEN`、`BLAKE3_OUT_LEN`、`BLAKE3_BLOCK_LEN`、`BLAKE3_CHUNK_LEN`、`BLAKE3_MAX_DEPTH`（位于 `mcpplibs::mwrap::blake3::macros`）
+- `import farnaherry.mwrap.blake3;`：`blake3_hasher`、标准哈希、密钥哈希、KDF、XOF seek 及重导出的宏映射
+- `import farnaherry.mwrap.blake3.macros;`：`BLAKE3_VERSION_STRING`、`BLAKE3_KEY_LEN`、`BLAKE3_OUT_LEN`、`BLAKE3_BLOCK_LEN`、`BLAKE3_CHUNK_LEN`、`BLAKE3_MAX_DEPTH`（位于 `farnaherry::mwrap::blake3::macros`）
 
 > More Modules API -> [模块与 API](docs/usage.md)
 
 ## 快速开始
 
 ```sh
-mcpp new blake3-demo --template mcpplibs.mwrap.blake3@1.8.9
+mcpp new blake3-demo --template farnaherry.mwrap.blake3@1.8.9
 cd blake3-demo
 mcpp run
 ```
 
 ```toml
 [dependencies]
-mcpplibs.mwrap.blake3 = "1.8.9"
+farnaherry.mwrap.blake3 = "1.8.9"
 ```
 
-同一翻译单元同时 `#include <mwrap/blake3/macros.hpp>` 与 `import mcpplibs.mwrap.blake3;` 时，须将所有 `#include` 置于首个 `import` 之前。
+同一翻译单元同时 `#include <mwrap/blake3/macros.hpp>` 与 `import farnaherry.mwrap.blake3;` 时，须将所有 `#include` 置于首个 `import` 之前。
 
 ## 许可
 
