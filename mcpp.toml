@@ -1,0 +1,50 @@
+# Module wrapper; upstream API preserved. Policy: mcpp-index/docs/mwrap.md.
+[package]
+namespace   = "mcpplibs.mwrap"
+name        = "blake3"
+version     = "1.8.9"
+description = "BLAKE3 1.8.9 C++23 modules for mcpp (import mcpplibs.mwrap.blake3;): hash, keyed hash, KDF and XOF API over compat.blake3, with constants in mcpplibs::mwrap::blake3::macros"
+license     = "Apache-2.0"
+authors     = ["mcpp-community"]
+repo        = "https://github.com/FarnaHerry/blake3-m"
+platforms   = ["linux", "macos", "windows"]
+
+[targets.blake3]
+kind = "lib"
+
+[build]
+sources      = ["src/*.cppm"]
+include_dirs = ["include"]
+
+[dependencies]
+compat.blake3 = "1.8.9"
+
+[test]
+discover = ["tests/*.cpp"]
+
+[package.metadata.mwrap]
+upstream-version = "1.8.9"
+
+[[runtime.deploy]]
+from = "LICENSE"
+to   = "licenses/blake3"
+
+[[runtime.deploy]]
+from = "NOTICE"
+to   = "licenses/blake3"
+
+[[runtime.deploy]]
+from = "upstream/blake3/README.md"
+to   = "licenses/blake3/upstream/blake3"
+
+[[runtime.deploy]]
+from = "upstream/blake3/LICENSE_A2"
+to   = "licenses/blake3/upstream/blake3"
+
+[[runtime.deploy]]
+from = "upstream/blake3/LICENSE_A2LLVM"
+to   = "licenses/blake3/upstream/blake3"
+
+[[runtime.deploy]]
+from = "upstream/blake3/LICENSE_CC0"
+to   = "licenses/blake3/upstream/blake3"

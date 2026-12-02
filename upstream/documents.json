@@ -1,0 +1,11 @@
+{
+  "upstream": "https://github.com/BLAKE3-team/BLAKE3",
+  "version": "1.8.9",
+  "tarball_sha256": "e5c4e4cc0cf38530aa34ed9db3579e0bcfb8a130029f724196a7e8ec9be69748",
+  "files": {
+    "upstream/blake3/LICENSE_A2": "00fcc7a934ddbc9ece2a7cc063ac788e284b703b1d705ccbba72d462aa97921e",
+    "upstream/blake3/LICENSE_A2LLVM": "a5695f57ea0c221e0e8b7d784ff774c35e88c3d3270353646a925880bb3492cc",
+    "upstream/blake3/LICENSE_CC0": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+    "upstream/blake3/README.md": "129edcd4fe45289a231e78b84bbdd0bfd9c983f0e8f1d168479b79b34dd0278e"
+  }
+}

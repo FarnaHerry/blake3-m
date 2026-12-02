@@ -1,0 +1,15 @@
+blake3-m: C++ module wrapper
+Copyright (c) 2026 mcpp-community contributors
+
+The wrapper contributions are licensed under the Apache License, Version 2.0.
+Upstream code, copied interfaces and dependencies retain their original
+licenses and copyright notices. BLAKE3 is released into the public domain with
+CC0 1.0, and alternatively licensed under Apache License 2.0 (with or without
+LLVM-exception):
+
+  The BLAKE3 Team (Jack O'Connor, Jean-Philippe Aumasson, Samuel Neves, Zooko Wilcox-O'Hearn)
+
+Its original README and licenses are retained in upstream/blake3/. The library
+itself is provided by compat.blake3 from the same release, and the macros of
+include/mwrap/blake3/macros.hpp are upstream's definitions. Provenance and
+checksums are recorded in upstream/documents.json.
